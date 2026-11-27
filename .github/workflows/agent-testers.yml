@@ -192,7 +192,7 @@ jobs:
   build-ios:
     needs: plan
     if: needs.plan.outputs.ios != '[]'
-    runs-on: macos-15
+    runs-on: macos-26   # DIALry: Expo SDK 58 needs Xcode 26.4+, and iOS 26 shows Liquid Glass
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -380,7 +380,7 @@ jobs:
 
   ios:
     needs: [plan, build-ios]
-    runs-on: macos-15
+    runs-on: macos-26   # DIALry: Expo SDK 58 needs Xcode 26.4+, and iOS 26 shows Liquid Glass
     timeout-minutes: 120
     strategy:
       fail-fast: false

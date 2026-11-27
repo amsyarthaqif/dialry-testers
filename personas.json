@@ -114,7 +114,7 @@
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
     "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "device": {"simulator": "iPhone 17 Pro Max", "ios": 26, "text_size": "extra-extra-extra-large", "theme": "light"}
   },
   {
     "id": "yuki",
@@ -123,7 +123,7 @@
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
     "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "medium", "theme": "dark"}
   },
   {
     "id": "amira",
