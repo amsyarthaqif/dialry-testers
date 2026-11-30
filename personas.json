@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "aina",
+    "platform": "ios",
+    "profile": "Office worker, 27, hungry at lunchtime, wants a place to eat nearby, normal text size.",
+    "goal": "Find a restaurant nearby, check what it offers, add one menu item with a price and save the shop.",
+    "locale": "en-MY",
+    "geo": [3.0733, 101.5185],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "farid",
+    "platform": "ios",
+    "profile": "Contractor, 45, large text, dark mode, little patience for fiddly maps.",
+    "goal": "Find the nearest hardware shop and a gym, using the map, the list, the filters and search.",
+    "locale": "en-MY",
+    "geo": [3.139, 101.6869],
+    "device": {"simulator": "iPhone 17 Pro Max", "ios": 26, "text_size": "extra-extra-extra-large", "theme": "dark"}
   }
 ]
